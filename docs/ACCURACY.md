@@ -101,7 +101,7 @@ matched to analog measurements. See [color values](TINYBASIC-COLORS.md). This op
 
 ### Experimental programmable zoom
 
-**Video > Patent Zoom** defaults to Off, using the command register's 1x/2x
+**Video > HW Zoom** defaults to Off, using the command register's 1x/2x
 zoom per axis as described in [US4232374A](https://patents.google.com/patent/US4232374A/en).
 With the option On, the write-only `$08F6` register described in
 [US4177462A](https://patents.justia.com/patent/4177462) selects the scale.
@@ -112,6 +112,6 @@ and applies experimental settings at horizontal blank.
 
 X zoom scales the object's start column and pixel width. Y zoom repeats
 bitmap rows from the object's programmed start line. Zoomed objects clip
-at the active raster edges. Patent Scroll can independently offset the
+at the active raster edges. **Video > HW Scroll** can independently offset the
 result in output dots and lines. Retail UV201 support for `$08F6` and its
 write timing remain unverified.

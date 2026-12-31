@@ -2,6 +2,22 @@
 
 Binary identities and release-specific setup requirements. Use the [installation guide](../README.md#installing) for current setup and the [accuracy report](ACCURACY.md) for current implementation status.
 
+## VideoBrain 20261206
+
+[December 6 build](../releases/VideoBrain_20261206.rbf).
+
+- **Video > HW Scroll** and **Video > HW Zoom** add independent scrolling and programmable 1x to 16x zoom from the [early Umtech patent](https://patents.google.com/patent/US4177462A/en). Both default to Off. Software must program the new registers to use them.
+- To try all three patent options with DVD Bounce, set **Colors** to **32 (Patent)** and turn on **HW Scroll** and **HW Zoom**.
+- The core now recognizes the DVD Bounce and Tiny BASIC Enhanced 2.2 BIN files automatically.
+- 240p and 480p output resynchronizes after a cartridge load or reset to prevent a shifted or shaking picture.
+
+### Artifact
+
+- File: `VideoBrain_20261206.rbf`
+- Build source: `9d26bfdc5b531cc806bce877517bb44f0cf1a00d`
+- Size: 3,001,632 bytes
+- SHA-256: `8a6e6c1e7bf1c19731b253b5ddd84d8a82bb331565877b5dd0353aa6bc8f0f5c`
+
 ## VideoBrain 20261203
 
 [December 3 build](../releases/VideoBrain_20261203.rbf).
